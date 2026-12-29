@@ -35,5 +35,14 @@
     </div>
     <h1>bas kaam khatam</h1>
   </main>
+<script>
+  const v = document.querySelector('video');
+  v.addEventListener('fullscreenchange', async () => {
+    try {
+      if (document.fullscreenElement) await screen.orientation.lock('landscape');
+      else screen.orientation.unlock();
+    } catch (e) {}
+  });
+</script>
 </body>
 </html>
