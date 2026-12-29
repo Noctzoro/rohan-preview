@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohan Preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background:#0a0a0c; color:#f2f2f2; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; min-height:100vh; }
+  #intro { position:fixed; inset:0; background:#0a0a0c; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; z-index:10; animation:introOut .4s ease 1.5s forwards; }
+  #intro .logo { font-size:34px; font-weight:800; letter-spacing:.02em; opacity:0; transform:translateY(14px); animation:rise .7s ease .1s forwards; }
+  #intro .by { font-size:14px; color:#9a9aa3; opacity:0; animation:rise .7s ease .45s forwards; }
+  #intro .bar { width:120px; height:3px; background:#232329; border-radius:99px; overflow:hidden; margin-top:8px; }
+  #intro .bar i { display:block; height:100%; width:0; background:#f2f2f2; animation:fill 1.2s ease .15s forwards; }
+  @keyframes rise { to { opacity:1; transform:none; } }
+  @keyframes fill { to { width:100%; } }
+  @keyframes introOut { to { opacity:0; visibility:hidden; } }
+  main { max-width:860px; margin:0 auto; padding:28px 16px 48px; }
+  .brand { font-size:15px; font-weight:700; letter-spacing:.04em; color:#9a9aa3; margin-bottom:18px; }
+  .player { background:#000; border:1px solid #232329; border-radius:16px; overflow:hidden; }
+  video { width:100%; display:block; background:#000; max-height:78vh; }
+  h1 { font-size:22px; margin:18px 0 6px; }
+  .meta { font-size:13px; color:#9a9aa3; }
+</style>
+</head>
+<body>
+  <div id="intro">
+    <div class="logo">Rohan Preview</div>
+    <div class="by">by Rohan</div>
+    <div class="bar"><i></i></div>
+  </div>
+  <main>
+    <div class="brand">ROHAN PREVIEW</div>
+    <div class="player">
+      <video controls playsinline preload="metadata" src=""></video>
+    </div>
+    <h1>bas kaam khatam</h1>
+    <div class="meta">by Rohan</div>
+  </main>
+</body>
+</html>
