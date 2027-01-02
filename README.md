@@ -18,3 +18,14 @@ self-contained `index.html` file with no build step and no dependencies.
 Open `index.html` in any modern browser, or serve the folder with any
 static file server. Set the video source on the `<video>` element in
 `index.html` to the file you want to preview.
+
+## Browser notes
+
+- Fullscreen rotation depends on the browser supporting the Screen
+  Orientation API; where it is not supported, the video still plays
+  fullscreen, it just keeps the current orientation.
+- Inline playback on mobile comes from the `playsinline` attribute, so
+  the video stays in the page instead of forcing the native player open.
+- There is nothing to install: the page is a single `index.html` with no
+  build step and no dependencies, so any static file server (or opening
+  the file directly) is enough.
